@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# 🚗 TP React — Composants et Props
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> **Cours :** Développement Front-End moderne avec React  
+> **Objectif :** Créer une application React pas à pas en utilisant les composants fonctionnels et les props.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🎯 Aperçu du projet
 
-### `npm start`
+Application React réalisée dans le cadre du TP 1. Elle présente une **galerie automobile** interactive avec des composants réutilisables, des props, PropTypes, et du style CSS personnalisé.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technologies utilisées
 
-### `npm test`
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-Custom-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📸 Captures d'écran
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🔹  Hello World
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+<img width="1127" height="337" alt="Screenshot 2026-03-22 005919" src="https://github.com/user-attachments/assets/bc84a574-a43e-46f9-a344-479cb7740d91" />
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🔹 Composant Greeting avec props
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+<img width="1290" height="414" alt="Screenshot 2026-03-22 010109" src="https://github.com/user-attachments/assets/82f97ebd-e1ca-40b2-b325-c87e7d6136ad" />
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 🔹 Composant Profil
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+<img width="910" height="549" alt="Screenshot 2026-03-22 013242" src="https://github.com/user-attachments/assets/9cec0dd6-3496-4132-b019-9ee4e9bf205f" />
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🔹  Galerie Automobile finale
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+<img width="1919" height="937" alt="Screenshot 2026-03-22 012002" src="https://github.com/user-attachments/assets/49e21f4c-7b98-48be-a43f-5669a422e2da" />
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 💡 Concepts appris
 
-### Making a Progressive Web App
+| Concept | Description |
+|---|---|
+| 🧩 **Composant fonctionnel** | Fonction JavaScript qui retourne du JSX |
+| 📦 **Props** | Données passées d'un composant parent à un composant enfant |
+| ✅ **PropTypes** | Validation du type des props reçues |
+| 🔁 **Réutilisabilité** | Un même composant utilisé plusieurs fois avec des données différentes |
+| 🗺️ **`.map()`** | Affichage dynamique d'une liste d'éléments |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*TP réalisé dans le cadre du cours de Développement Front-End moderne avec React* 🎓
